@@ -803,27 +803,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
-  /* Banknote reveal animation on #work scroll */
-  gsap.fromTo(
-    "#banknote",
-    { opacity: 0, y: 40, rotation: -8, scale: 0.85 },
-    {
-      opacity: 1,
-      y: 0,
-      rotation: 0,
-      scale: 1,
-      duration: 1.4,
-      ease: "power3.out",
-      scrollTrigger: {
-        trigger: "#work",
-        start: "top 82%",
-        end: "top 55%",
-        scrub: false,
-        once: true
-      }
-    }
-  );
-
   function computeDesktopSvgGeometry() {
     const stage = document.getElementById("processStage");
     const svg = document.getElementById("processSvgDesktop");
