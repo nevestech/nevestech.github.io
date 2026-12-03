@@ -1157,43 +1157,81 @@ button {
 }
 
 /* ==========================================================================
-   SECTION 5: CEU E NUVENS
+   SECTION 5: 3-LAYER ATMOSPHERIC CLOUD TRANSITION
    ========================================================================== */
 
-   .ceu {
+   .clouds-section {
    position: relative;
-   height: 100vh;
+   width: 100%;
+   min-height: 100vh;
+   background: linear-gradient(180deg, #000000 0%, #04122e 34%, #0b3c8a 60%, #2a9be2 82%, #FFFFFF 100%);
    overflow: hidden;
-   background: linear-gradient(to bottom, #000 0%, #0033ff 45%, #1e90ff 75%, #fff 100%);
    }
 
-   .nuvem {
+   .clouds-section::before {
+   content: "";
    position: absolute;
-   left: -40%;
-   animation: mover linear infinite;
+   top: 0;
+   left: 0;
+   right: 0;
+   height: 34%;
+   background: linear-gradient(180deg, #000000 0%, transparent 100%);
+   z-index: 3;
+   pointer-events: none;
+   }
+
+   .clouds-section::after {
+   content: "";
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   height: 34%;
+   background: linear-gradient(180deg, transparent 0%, #FFFFFF 100%);
+   z-index: 3;
+   pointer-events: none;
+   }
+
+   .fraaame-cloud-layer {
+   position: absolute;
+   inset: -12% -6%;
+   pointer-events: none;
+   will-change: transform;
+   transform: translateZ(0);
+   }
+
+   .fraaame-layer--back {
+   opacity: 0.62;
+   z-index: 0;
+   }
+
+   .fraaame-layer--mid {
+   z-index: 1;
+   }
+
+   .fraaame-layer--front {
+   z-index: 2;
+   }
+
+   .cloud-img {
+   position: absolute;
+   width: clamp(200px, 25vw, 450px);
+   height: auto;
+   object-fit: contain;
+   filter: drop-shadow(0 8px 24px rgba(0,0,0,0.35));
    will-change: transform;
    }
 
-   /* Fundo: pequenas, altas, lentas */
-   .n1 { top: 18%; width: 300px; opacity: .6; filter: blur(1px); animation-duration: 110s; animation-delay: -60s; }
-   .n2 { top: 30%; width: 350px; opacity: .7; animation-duration: 90s; animation-delay: -30s; }
-
-   /* Meio */
-   .n3 { top: 50%; width: 450px; animation-duration: 60s; animation-delay: -20s; }
-
-   /* Frente: grandes, baixas, rápidas */
-   .n4 { top: 62%; width: 600px; animation-duration: 45s; animation-delay: -10s; }
-   .n5 { top: 70%; width: 700px; animation-duration: 40s; animation-delay: -25s; }
-
-   @keyframes mover {
-   from { transform: translateX(0); }
-   to   { transform: translateX(180vw); }
-   }
+   /* Posições iniciais das 5 imagens dentro das camadas */
+   .cloud-back-1 { top: 20%; left: -15%; width: clamp(180px, 18vw, 300px); opacity: 0.55; }
+   .cloud-back-2 { top: 55%; right: -10%; width: clamp(220px, 22vw, 340px); opacity: 0.5; }
+   .cloud-mid-1 { top: 45%; left: 10%; width: clamp(260px, 26vw, 380px); opacity: 0.7; }
+   .cloud-front-1 { top: 65%; right: 5%; width: clamp(300px, 30vw, 420px); opacity: 0.85; }
+   .cloud-front-2 { top: 78%; left: -8%; width: clamp(280px, 28vw, 400px); opacity: 0.8; }
 
    /* ==========================================================================
     SECTION 6: PORTFOLIO / PROJECTS (#projects)
     ========================================================================== */
-  position: relative;
   background: var(--bg-white);
   color: var(--dark-heading);
   padding: clamp(110px, 12vw, 190px) clamp(20px, 4vw, 60px) clamp(90px, 9.5vw, 150px);
@@ -2993,7 +3031,7 @@ html.no-gsap .faq-row {
 }
 
 @media (max-width: 760px) {
-  .ceu {
+  .clouds-section {
     min-height: 46svh;
   }
 
