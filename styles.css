@@ -1157,111 +1157,42 @@ button {
 }
 
 /* ==========================================================================
-   SECTION 5: 3-LAYER ATMOSPHERIC CLOUD TRANSITION
+   SECTION 5: CEU E NUVENS
    ========================================================================== */
 
-.clouds-section {
-  position: relative;
-  width: 100%;
-  min-height: 100vh;
-  background: linear-gradient(180deg, #000000 0%, #04122e 34%, #0b3c8a 60%, #2a9be2 82%, #FFFFFF 100%);
-  overflow: hidden;
-}
-
-.clouds-section::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 34%;
-  background: linear-gradient(180deg, #000000 0%, transparent 100%);
-  z-index: 3;
-  pointer-events: none;
-}
-
-.clouds-section::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 34%;
-  background: linear-gradient(180deg, transparent 0%, #FFFFFF 100%);
-  z-index: 3;
-  pointer-events: none;
-}
-
-.fraaame-cloud-layer {
-  position: absolute;
-  inset: -12% -6%;
-  pointer-events: none;
-  will-change: transform;
-  transform: translateZ(0);
-}
-
-.fraaame-layer--back {
-  opacity: 0.62;
-  z-index: 0;
-}
-
-.fraaame-layer--mid {
-  z-index: 1;
-}
-
-.fraaame-layer--front {
-  z-index: 2;
-}
-
-.cloud-svg {
-  width: 100%;
-  height: 100%;
-}
-
-/* ==========================================================================
-   SECTION 6: PORTFOLIO / PROJECTS (#projects)
-   ========================================================================== */
-
-   .defined-clouds {
-   position: absolute;
-   inset: 0;
-   pointer-events: none;
-   z-index: 2;
-   overflow: visible;
+   .ceu {
+   position: relative;
+   height: 100vh;
+   overflow: hidden;
+   background: linear-gradient(to bottom, #000 0%, #0033ff 45%, #1e90ff 75%, #fff 100%);
    }
 
-   .defined-cloud {
+   .nuvem {
    position: absolute;
+   left: -40%;
+   animation: mover linear infinite;
    will-change: transform;
-   transform: translateZ(0);
-   opacity: 0;
    }
 
-   .cloud-layer--back {
-   top: -8%;
-   left: -6%;
-   width: clamp(300px, 38vw, 520px);
-   height: auto;
-   z-index: 0;
+   /* Fundo: pequenas, altas, lentas */
+   .n1 { top: 18%; width: 300px; opacity: .6; filter: blur(1px); animation-duration: 110s; animation-delay: -60s; }
+   .n2 { top: 30%; width: 350px; opacity: .7; animation-duration: 90s; animation-delay: -30s; }
+
+   /* Meio */
+   .n3 { top: 50%; width: 450px; animation-duration: 60s; animation-delay: -20s; }
+
+   /* Frente: grandes, baixas, rápidas */
+   .n4 { top: 62%; width: 600px; animation-duration: 45s; animation-delay: -10s; }
+   .n5 { top: 70%; width: 700px; animation-duration: 40s; animation-delay: -25s; }
+
+   @keyframes mover {
+   from { transform: translateX(0); }
+   to   { transform: translateX(180vw); }
    }
 
-   .cloud-layer--mid {
-   top: 8%;
-   right: -4%;
-   width: clamp(340px, 42vw, 560px);
-   height: auto;
-   z-index: 1;
-   }
-
-   .cloud-layer--front {
-   bottom: -6%;
-   left: 4%;
-   width: clamp(310px, 40vw, 500px);
-   height: auto;
-   z-index: 2;
-   }
-
-.projects-section {
+   /* ==========================================================================
+    SECTION 6: PORTFOLIO / PROJECTS (#projects)
+    ========================================================================== */
   position: relative;
   background: var(--bg-white);
   color: var(--dark-heading);
@@ -3062,7 +2993,7 @@ html.no-gsap .faq-row {
 }
 
 @media (max-width: 760px) {
-  .clouds-section {
+  .ceu {
     min-height: 46svh;
   }
 

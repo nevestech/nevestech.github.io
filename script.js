@@ -960,40 +960,6 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     });
 
-    /* Defined clouds parallax (distinct shapes) */
-    gsap.to(".cloud-layer--back", {
-      yPercent: 30,
-      ease: "none",
-      scrollTrigger: {
-        trigger: ".clouds-section",
-        start: "top bottom",
-        end: "bottom top",
-        scrub: 0.35
-      }
-    });
-
-    gsap.to(".cloud-layer--mid", {
-      yPercent: -20,
-      ease: "none",
-      scrollTrigger: {
-        trigger: ".clouds-section",
-        start: "top bottom",
-        end: "bottom top",
-        scrub: 0.5
-      }
-    });
-
-    gsap.to(".cloud-layer--front", {
-      yPercent: 40,
-      ease: "none",
-      scrollTrigger: {
-        trigger: ".clouds-section",
-        start: "top bottom",
-        end: "bottom top",
-        scrub: 0.6
-      }
-    });
-
     // Section 6: Projects Scrubbed Stagger Reveal
     gsap.fromTo(
       ".projects-headline, .projects-sub, .project-card",

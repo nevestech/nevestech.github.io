@@ -248,96 +248,12 @@
     <!-- =========================================================
          SECTION 5: 3-LAYER ATMOSPHERIC CLOUD TRANSITION
          ========================================================= -->
-    <section class="clouds-section fraaame-section" aria-hidden="true">
-      <div class="fraaame-cloud-layer fraaame-layer--back" data-cloud-layer="back">
-        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
-          <defs>
-            <filter id="fcBlurBack" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="44"/>
-            </filter>
-            <radialGradient id="fcBlueDeep" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#0076c2" stop-opacity="0.58"/>
-              <stop offset="55%" stop-color="#0b2f8f" stop-opacity="0.34"/>
-              <stop offset="100%" stop-color="#01040f" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <g filter="url(#fcBlurBack)">
-            <ellipse class="fc-drift" cx="220" cy="240" rx="290" ry="115" fill="url(#fcBlueDeep)"/>
-            <ellipse class="fc-drift" cx="560" cy="195" rx="340" ry="125" fill="url(#fcBlueDeep)"/>
-            <ellipse class="fc-drift" cx="940" cy="220" rx="320" ry="120" fill="url(#fcBlueDeep)"/>
-            <ellipse class="fc-drift" cx="1260" cy="255" rx="280" ry="110" fill="url(#fcBlueDeep)"/>
-            <ellipse class="fc-drift" cx="380" cy="340" rx="310" ry="115" fill="url(#fcBlueDeep)"/>
-            <ellipse class="fc-drift" cx="1090" cy="340" rx="310" ry="115" fill="url(#fcBlueDeep)"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="fraaame-cloud-layer fraaame-layer--mid" data-cloud-layer="mid">
-        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
-          <defs>
-            <filter id="fcBlurMid" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="30"/>
-            </filter>
-            <radialGradient id="fcBlueGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#dcecff" stop-opacity="0.75"/>
-              <stop offset="45%" stop-color="#3880ff" stop-opacity="0.46"/>
-              <stop offset="100%" stop-color="#071d38" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <g filter="url(#fcBlurMid)">
-            <ellipse cx="190" cy="360" rx="290" ry="110" fill="url(#fcBlueGlow)"/>
-            <ellipse cx="520" cy="330" rx="340" ry="130" fill="url(#fcBlueGlow)"/>
-            <ellipse cx="890" cy="345" rx="350" ry="128" fill="url(#fcBlueGlow)"/>
-            <ellipse cx="1250" cy="365" rx="300" ry="112" fill="url(#fcBlueGlow)"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="fraaame-cloud-layer fraaame-layer--front" data-cloud-layer="front">
-        <svg class="cloud-svg" viewBox="0 0 1440 620" preserveAspectRatio="none">
-          <defs>
-            <filter id="fcBlurFront" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="24"/>
-            </filter>
-            <linearGradient id="fcWhiteMist" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#dcecff" stop-opacity="0.45"/>
-              <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.9"/>
-              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
-            </linearGradient>
-          </defs>
-          <g filter="url(#fcBlurFront)">
-            <ellipse cx="170" cy="510" rx="360" ry="145" fill="url(#fcWhiteMist)"/>
-            <ellipse cx="540" cy="495" rx="390" ry="160" fill="url(#fcWhiteMist)"/>
-            <ellipse cx="930" cy="505" rx="400" ry="155" fill="url(#fcWhiteMist)"/>
-            <ellipse cx="1300" cy="518" rx="340" ry="148" fill="url(#fcWhiteMist)"/>
-          </g>
-        </svg>
-      </div>
-
-      <!-- Defined cloud layers (more visible, distinct shapes) -->
-      <div class="defined-clouds" aria-hidden="true">
-        <!-- Back layer: large soft clouds -->
-        <div class="defined-cloud cloud-layer--back" data-cloud-layer="defined-back">
-          <svg viewBox="0 0 560 220" preserveAspectRatio="none">
-            <path d="M20 120 Q60 100 110 110 Q160 120 220 100 Q280 90 340 100 Q400 110 460 90 Q520 80 560 100 Q560 130 520 150 Q440 160 360 150 Q280 150 200 140 Q120 140 50 125 Z" fill="#dcecff" opacity="0.75"/>
-            <path d="M100 140 Q140 120 190 130 Q240 140 300 130 Q360 130 420 130 Q480 130 540 140 Q560 160 500 170 Q400 180 300 170 Q200 170 120 150 Z" fill="#bcd7ff" opacity="0.6"/>
-          </svg>
-        </div>
-        <!-- Mid layer: medium clouds -->
-        <div class="defined-cloud cloud-layer--mid" data-cloud-layer="defined-mid">
-          <svg viewBox="0 0 500 180" preserveAspectRatio="none">
-            <path d="M40 100 Q80 80 130 90 Q180 100 240 90 Q300 90 360 100 Q420 110 440 80 Q460 60 420 60 Q360 70 300 70 Q240 80 180 90 Q100 90 40 100 Z" fill="#FFFFFF" opacity="0.85"/>
-            <path d="M150 120 Q190 100 240 110 Q300 120 360 110 Q420 110 460 100 Q480 90 440 90 Q380 100 300 110 Q220 120 150 120 Z" fill="#dcecff" opacity="0.7"/>
-          </svg>
-        </div>
-        <!-- Front layer: smaller, sharper clouds -->
-        <div class="defined-cloud cloud-layer--front" data-cloud-layer="defined-front">
-          <svg viewBox="0 0 440 160" preserveAspectRatio="none">
-            <path d="M30 90 Q70 70 120 80 Q170 90 230 80 Q290 80 350 90 Q410 100 430 70 Q440 50 400 60 Q340 70 280 80 Q220 90 160 90 Q80 90 30 90 Z" fill="#FFFFFF" opacity="0.9"/>
-            <path d="M80 110 Q120 90 170 100 Q230 110 290 100 Q350 100 410 110 Q430 130 370 140 Q290 150 200 140 Q120 140 60 120 Z" fill="#bcd7ff" opacity="0.8"/>
-          </svg>
-        </div>
-      </div>
+    <section class="ceu" aria-hidden="true">
+      <img src="./assets/nuvem1.jpg" class="nuvem n1" alt="Nuvem">
+      <img src="./assets/nuvem2.jpg" class="nuvem n2" alt="Nuvem">
+      <img src="./assets/nuvem3.jpg" class="nuvem n3" alt="Nuvem">
+      <img src="./assets/nuvem4.jpg" class="nuvem n4" alt="Nuvem">
+      <img src="./assets/nuvem5.jpg" class="nuvem n5" alt="Nuvem">
     </section>
 
     <!-- =========================================================
