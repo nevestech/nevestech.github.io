@@ -1222,12 +1222,23 @@ button {
    will-change: transform;
    }
 
-   /* Posições iniciais das 5 imagens dentro das camadas */
-   .cloud-back-1 { top: 20%; left: -15%; width: clamp(180px, 18vw, 300px); opacity: 0.55; }
-   .cloud-back-2 { top: 55%; right: -10%; width: clamp(220px, 22vw, 340px); opacity: 0.5; }
-   .cloud-mid-1 { top: 45%; left: 10%; width: clamp(260px, 26vw, 380px); opacity: 0.7; }
-   .cloud-front-1 { top: 65%; right: 5%; width: clamp(300px, 30vw, 420px); opacity: 0.85; }
-   .cloud-front-2 { top: 78%; left: -8%; width: clamp(280px, 28vw, 400px); opacity: 0.8; }
+   /* Camada BACK — nuvens pequenas, altas, lentas (espalhadas por todo o céu) */
+   .cloud-back-1 { top: 12%; left: -8%; width: clamp(220px, 22vw, 340px); opacity: 0.55; }
+   .cloud-back-2 { top: 28%; right: -12%; width: clamp(260px, 26vw, 380px); opacity: 0.5; }
+   .cloud-back-3 { top: 45%; left: 35%; width: clamp(200px, 20vw, 320px); opacity: 0.45; }
+   .cloud-back-4 { top: 58%; right: 20%; width: clamp(240px, 24vw, 360px); opacity: 0.5; }
+   .cloud-back-5 { top: 75%; left: 60%; width: clamp(210px, 21vw, 330px); opacity: 0.48; }
+
+   /* Camada MID — nuvens médias, médias velocidades */
+   .cloud-mid-1 { top: 35%; left: -5%; width: clamp(280px, 28vw, 400px); opacity: 0.7; }
+   .cloud-mid-2 { top: 60%; right: 10%; width: clamp(300px, 30vw, 420px); opacity: 0.65; }
+   .cloud-mid-3 { top: 70%; left: 40%; width: clamp(260px, 26vw, 380px); opacity: 0.6; }
+
+   /* Camada FRONT — nuvens grandes, baixas, rápidas */
+   .cloud-front-1 { top: 62%; right: 5%; width: clamp(320px, 32vw, 450px); opacity: 0.85; }
+   .cloud-front-2 { top: 78%; left: -8%; width: clamp(300px, 30vw, 420px); opacity: 0.8; }
+   .cloud-front-3 { top: 40%; left: 20%; width: clamp(340px, 34vw, 460px); opacity: 0.8; }
+   .cloud-front-4 { top: 85%; right: 25%; width: clamp(310px, 31vw, 430px); opacity: 0.75; }
 
    /* ==========================================================================
     SECTION 6: PORTFOLIO / PROJECTS (#projects)
